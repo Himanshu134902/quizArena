@@ -8,6 +8,9 @@ const CreateQuiz = lazy(() => import("./pages/CreateQuiz"));
 const HostRoom = lazy(() => import("./pages/HostRoom"));
 const PlayerRoom = lazy(() => import("./pages/PlayerRoom"));
 
+const HostDashboard = lazy(() => import("./pages/HostDashboard"));
+
+
 // A simple loading spinner for transitions
 const PageLoader = () => (
   <div className="flex justify-center items-center h-[calc(100vh-4rem)]">
@@ -21,6 +24,7 @@ export default function App() {
       <Suspense fallback={<PageLoader />}>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/dashboard" element={<HostDashboard />} />
           <Route path="/create" element={<CreateQuiz />} />
           <Route path="/host/:quizId" element={<HostRoom />} />
           {/* PlayerRoom doesn't get the Navbar to save screen space on mobile */}

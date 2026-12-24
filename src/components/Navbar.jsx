@@ -13,7 +13,7 @@ export default function Navbar() {
         </Link>
         
         <nav className="navbar-nav">
-          <Link to="/create" className="navbar-link">
+          <Link to="/dashboard" className="navbar-link">
             Host a Quiz
           </Link>
         </nav>
